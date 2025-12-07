@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Management System</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>iLMS</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#courses">My Courses</a></li>
+                <li><a href="#calendar">Calendar</a></li>
+                <li><a href="#grades">Grades</a></li>
+                <li><a href="#resources">Resources</a></li>
+            </ul>
+            <div class="nav-right">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search courses...">
+                </div>
+                <div class="notifications">
+                    <i class="fas fa-bell"></i>
+                    <span class="badge">3</span>
+                </div>
+                <div class="user-profile">
+                    <img src="https://tse1.explicit.bing.net/th/id/OIP.audMX4ZGbvT2_GJTx2c4GgHaHw?rs=1&pid=ImgDetMain&o=7&rm=3" alt="User">
+                    <span>Aditya Anand</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="main-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><i class="fas fa-home"></i> Home</li>
+                    <li><i class="fas fa-book"></i> All Courses</li>
+                    <li><i class="fas fa-calendar"></i> Schedule</li>
+                    <li><i class="fas fa-tasks"></i> Assignments</li>
+                    <li><i class="fas fa-comments"></i> Discussions</li>
+                    <li><i class="fas fa-chart-line"></i> Progress</li>
+                </ul>
+            </div>
+            <div class="sidebar-section">
+                <h3>My Courses</h3>
+                <ul class="course-list">
+                    <li>
+                        <div class="course-item">
+                            <span class="course-color" style="background: #4CAF50;"></span>
+                            <span>Web Development</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="course-item">
+                            <span class="course-color" style="background: #2196F3;"></span>
+                            <span>Data Science</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="course-item">
+                            <span class="course-color" style="background: #FF9800;"></span>
+                            <span>Machine Learning</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="content">
+            <!-- Dashboard Header -->
+            <div class="dashboard-header">
+                <h1>Welcome back, Aditya!</h1>
+                <p>Here's what's happening with your courses today</p>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: #4CAF50;">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>6</h3>
+                        <p>Active Courses</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: #2196F3;">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>12</h3>
+                        <p>Pending Tasks</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: #FF9800;">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>24h</h3>
+                        <p>Learning Time</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: #9C27B0;">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>85%</h3>
+                        <p>Completion Rate</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Upcoming Deadlines -->
+            <div class="section">
+                <div class="section-header">
+                    <h2>Upcoming Deadlines</h2>
+                    <a href="#" class="view-all">View All</a>
+                </div>
+                <div class="deadlines-list">
+                    <div class="deadline-item urgent">
+                        <div class="deadline-date">
+                            <span class="day">15</span>
+                            <span class="month">Dec</span>
+                        </div>
+                        <div class="deadline-info">
+                            <h4>Final Project Submission</h4>
+                            <p>Web Development - Module 5</p>
+                        </div>
+                        <div class="deadline-status">
+                            <span class="status-badge urgent">Due Soon</span>
+                        </div>
+                    </div>
+                    <div class="deadline-item">
+                        <div class="deadline-date">
+                            <span class="day">18</span>
+                            <span class="month">Dec</span>
+                        </div>
+                        <div class="deadline-info">
+                            <h4>Quiz: Machine Learning Basics</h4>
+                            <p>Machine Learning - Week 3</p>
+                        </div>
+                        <div class="deadline-status">
+                            <span class="status-badge">Upcoming</span>
+                        </div>
+                    </div>
+                    <div class="deadline-item">
+                        <div class="deadline-date">
+                            <span class="day">20</span>
+                            <span class="month">Dec</span>
+                        </div>
+                        <div class="deadline-info">
+                            <h4>Assignment: Data Analysis</h4>
+                            <p>Data Science - Module 2</p>
+                        </div>
+                        <div class="deadline-status">
+                            <span class="status-badge">Upcoming</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Course Progress -->
+            <div class="section">
+                <div class="section-header">
+                    <h2>Course Progress</h2>
+                </div>
+                <div class="courses-grid">
+                    <div class="course-card" data-course="web-development">
+                        <div class="course-header">
+                            <img src="https://via.placeholder.com/300x150/4CAF50/fff?text=Web+Dev" alt="Course">
+                            <span class="course-badge">In Progress</span>
+                        </div>
+                        <div class="course-body">
+                            <h3>Web Development Bootcamp</h3>
+                            <p>Learn HTML, CSS, JavaScript and more</p>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 65%;"></div>
+                            </div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-clock"></i> 65% Complete</span>
+                                <span><i class="fas fa-video"></i> 24/40 Lessons</span>
+                            </div>
+                        </div>
+                        <div class="course-footer">
+                            <button class="btn-primary">Continue Learning</button>
+                        </div>
+                    </div>
+
+                    <div class="course-card" data-course="data-science">
+                        <div class="course-header">
+                            <img src="https://via.placeholder.com/300x150/2196F3/fff?text=Data+Science" alt="Course">
+                            <span class="course-badge">In Progress</span>
+                        </div>
+                        <div class="course-body">
+                            <h3>Data Science Fundamentals</h3>
+                            <p>Master Python, Pandas, and NumPy</p>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 40%;"></div>
+                            </div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-clock"></i> 40% Complete</span>
+                                <span><i class="fas fa-video"></i> 12/30 Lessons</span>
+                            </div>
+                        </div>
+                        <div class="course-footer">
+                            <button class="btn-primary">Continue Learning</button>
+                        </div>
+                    </div>
+
+                    <div class="course-card" data-course="machine-learning">
+                        <div class="course-header">
+                            <img src="https://via.placeholder.com/300x150/FF9800/fff?text=ML" alt="Course">
+                            <span class="course-badge new">New</span>
+                        </div>
+                        <div class="course-body">
+                            <h3>Machine Learning A-Z</h3>
+                            <p>AI and ML from scratch</p>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 15%;"></div>
+                            </div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-clock"></i> 15% Complete</span>
+                                <span><i class="fas fa-video"></i> 5/35 Lessons</span>
+                            </div>
+                        </div>
+                        <div class="course-footer">
+                            <button class="btn-primary">Continue Learning</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Activity -->
+            <div class="section">
+                <div class="section-header">
+                    <h2>Recent Activity</h2>
+                </div>
+                <div class="activity-list">
+                    <div class="activity-item">
+                        <div class="activity-icon" style="background: #4CAF50;">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <div class="activity-content">
+                            <p><strong>Completed</strong> Module 4: Advanced JavaScript</p>
+                            <span class="activity-time">2 hours ago</span>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon" style="background: #2196F3;">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <div class="activity-content">
+                            <p><strong>Submitted</strong> Assignment: Python Data Structures</p>
+                            <span class="activity-time">5 hours ago</span>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon" style="background: #FF9800;">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="activity-content">
+                            <p><strong>Achieved</strong> 90% on Quiz: CSS Fundamentals</p>
+                            <span class="activity-time">1 day ago</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

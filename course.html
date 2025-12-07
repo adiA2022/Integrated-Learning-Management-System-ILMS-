@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .course-container{max-width:1000px;margin:2rem auto;padding:1rem}
+        .course-header{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+        .course-header h1{margin:0}
+        .progress-bar{background:#eee;border-radius:999px;height:12px;overflow:hidden}
+        .progress-fill{height:100%;background:#4caf50;width:0}
+        .lessons{margin-top:1.5rem}
+        .lesson{display:flex;align-items:center;justify-content:space-between;padding:0.75rem;border-radius:8px;margin-bottom:0.5rem;background:#fafafa}
+        .lesson.completed{background:#e6ffed}
+        .lesson button{padding:0.4rem 0.75rem;border-radius:6px;border:0;cursor:pointer}
+        .btn-back{display:inline-block;margin-bottom:1rem}
+    </style>
+</head>
+<body>
+    <div class="course-container">
+        <a class="btn-back" href="index.html">← Back to Dashboard</a>
+        <div class="course-header">
+            <div>
+                <h1 id="courseTitle">Course Title</h1>
+                <p id="courseDesc">Course description</p>
+            </div>
+            <div style="min-width:260px">
+                <div style="font-size:0.9rem;margin-bottom:0.5rem">Progress</div>
+                <div class="progress-bar"><div id="courseProgress" class="progress-fill"></div></div>
+                <div id="progressText" style="margin-top:0.5rem;text-align:right">0% Complete</div>
+            </div>
+        </div>
+
+        <div class="lessons">
+            <h2>Lessons</h2>
+            <div id="lessonsList"></div>
+        </div>
+    </div>
+
+    <script src="course.js"></script>
+</body>
+</html>

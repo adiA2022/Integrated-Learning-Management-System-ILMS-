@@ -1,0 +1,23 @@
+# Java / Maven
+target/
+*.class
+*.log
+.mvn/
+*.jar
+*.war
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (if applicable in future)
+node_modules/
+npm-debug.log
